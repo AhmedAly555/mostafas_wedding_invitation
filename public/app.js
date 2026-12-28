@@ -52,6 +52,7 @@
     text: 'زفاف مصطفى وعلياء',
     dates: '20261231T170000Z/20261231T210000Z',
     location: 'قاعة الصاوي',
+    details: 'https://maps.app.goo.gl/NYcPHZJ3ceKpJ2QJ8',
   });
 
   /* الخريطة */
